@@ -68,12 +68,17 @@ $specialPageAliases['vi'] = [
 	'SimpleChanges' => [ 'Thay_đổi_đơn_giản' ],
 ];
 
-/** Simplified Chinese (中文（简体）‎) */
+/** Chinese (中文) */
+$specialPageAliases['zh'] = [
+	'SimpleChanges' => [ 'Simplechanges' ],
+];
+
+/** Simplified Chinese (中文（简体）) */
 $specialPageAliases['zh-hans'] = [
 	'SimpleChanges' => [ '简单更改' ],
 ];
 
-/** Traditional Chinese (中文（繁體）‎) */
+/** Traditional Chinese (中文（繁體）) */
 $specialPageAliases['zh-hant'] = [
-	'SimpleChanges' => [ '簡易更改' ],
+	'SimpleChanges' => [ '簡易變更', '簡易更改' ],
 ];
